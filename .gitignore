@@ -1,0 +1,23 @@
+# 自动备份目录（git 已能替代）
+backup_*/
+
+# 发布产物
+release-dsh/
+*.zip
+
+# 与仓库内容重复的副本
+repo-dsh/
+rime-wugniu_soutseu (words added)/
+
+# 历史快照（git 已有历史）
+wugniu_soutseu.words.20-33-dsh.yaml
+
+# 系统与编辑器
+Thumbs.db
+desktop.ini
+.DS_Store
+.obsidian/
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,1648 @@
+# Rime dictionary
+# encoding: utf-8
+# 苏州话方言词库（基于定稿《苏州市方言志》全本与 wugniu_soutseu.dict.yaml 校订）
+# 1. 特殊地名同时提供【实际苏州话读音】(权重5000) 与【字面逐字读音】(权重2000)；
+#    输入字面读音时，由 rime.lua 自动在候选旁备注 〔实读 xxx〕。
+# 2. 全部方言词语、熟语、歇后语、谚语及高频口语均已按苏州话实际音系消歧定音。
+---
+name: wugniu_soutseu.words
+version: "2026.12.02"
+sort: by_weight
+use_preset_vocabulary: false
+...
+#以下经我手工校对，不确定的字音在编号上做+1处理，手工改字的做+2处理
+
+# === 一、苏州特殊地名（实际读音 + 字面读音双拼） ===
+北浩街	poq ngau ka	5000
+北浩街	poq ghau ka	2000
+碧凤坊	piq ghon faon	5000
+碧凤坊	piq von faon	2000
+马大箓巷	mo daeq deu ghaon	5000
+马大箓巷	mo da loq ghaon	2000
+马医科	mo gni khou	5000
+马医科	mo i khou	2000
+葑门	fu men	5000
+葑门	fon men	2000
+带城桥	te zen jiau	5000
+带城桥	ta zen jiau	2000
+天津	thie tshin	5000
+天津	thie tsin	2000
+铁瓶巷	thiq bi ghaon	5000
+铁瓶巷	thiq bin ghaon	2000
+大柳枝巷	dou lieu tsen ghaon	5000
+大柳枝巷	dou lieu tsy ghaon	2000
+大柳枝巷	da lieu tsy ghaon	2000
+小柳枝巷	siau lieu tsen ghaon	5000
+小柳枝巷	siau lieu tsy ghaon	2000
+调丰巷	diau fen ghaon	5000
+调丰巷	diau fon ghaon	2000
+南浩街	noe ngau ka	5000
+南浩街	noe ghau ka	2000
+芦墟	lou chiu	5000
+芦墟	lou shiu	2000
+临顿路	len ten lou	5000
+临顿路	lin ten lou	2000
+甪直	loq zeq	5000
+甪直	lu zeq	2000
+陆墓	loq m	5000
+陆墓	loq mou	2000
+装驾桥巷	tsaon ka jiau ghaon	5000
+装驾桥巷	tsaon cia jiau ghaon	2000
+枣市桥	tsau tsy jiau	5000
+枣市桥	tsau zy jiau	2000
+震泽	tsin zaeq	5000
+震泽	tsen zeq	2000
+接驾桥	tsiq ka jiau	5000
+接驾桥	tsiq cia jiau	2000
+胥口	syu kheu	5000
+胥口	si kheu	2000
+乘马坡巷	zen mo bi ghaon	5000
+乘马坡巷	zen mo phou ghaon	2000
+谢衙前	zian nga zie	5000
+谢衙前	zia nga zie	2000
+盛泽	zan zaeq	5000
+盛泽	zen zeq	2000
+盛家带	zan ka de	5000
+盛家带	zen ka ta	2000
+上津桥	zaon sin jiau	5000
+上津桥	zaon tsin jiau	2000
+陈墓	zen m	5000
+陈墓	zen mo	2000
+硕放	zaeq faon	5000
+硕放	zeq faon	2000
+日晖桥	zaeq hue jiau	5000
+日晖桥	gniq hue jiau	2000
+乔司空巷	jiau sy kou ghaon	5000
+乔司空巷	jiau sy khon ghaon	2000
+油斯弄	gnieu sy lon	5000
+油斯弄	yeu sy lon	2000
+浒墅关	shiu zy kue	5000
+浒墅关	hou zy kue	2000
+唯亭	yi din	5000
+唯亭	vi din	2000
+游马坡巷	yeu meq pou ghaon	5000
+游马坡巷	yeu mo phou ghaon	2000
+阳澄湖	yan zan ghou	5000
+阳澄湖	yan zen ghou	2000
+养育巷	yan gnioq ghaon	5000
+养育巷	yan ioq ghaon	2000
+钮家巷	ngeu ka ghaon	5000
+钮家巷	gnieu ka ghaon	2000
+梵门桥巷	nge men jiau ghaon	5000
+梵门桥巷	ve men jiau ghaon	2000
+乐桥	ngoq jiau	5000
+乐桥	loq jiau	2000
+下津桥	gho sin jiau	5000
+下津桥	gho tsin jiau	2000
+皇废基	waon fu ci	5000
+皇废基	waon fi ci	2000
+黄埭	waon de	5000
+黄埭	waon da	2000
+黄鹂坊桥	waon gni faon jiau	5000
+黄鹂坊桥	waon li faon jiau	2000
+因果巷	an kou ghaon	5000
+因果巷	in kou ghaon	2000
+吴趋坊	ng tshyu faon	5000
+吴趋坊	ghou tshi faon	2000
+
+
+
+
+
+
+# === 三、《苏州市方言志》全量方言词语、熟语与高频口语 ===
+# 小节依原书目录；读音与权重沿用底本，未作改动。
+
+# ======== 一、事物名称 ========
+
+# --- 1. 气象 ---
+霍显	hoq shie	1500
+发冷汛	faeq lan sin	1500
+热显	gniq shie	1500
+空阵头	khon zen deu	1500
+濛松雨	mon son yu	1500
+长脚雨	zan ciaq yu	1500
+迷露	mi lou	1400
+凌唐	lin daon	1400
+阴仔天	in tsy thie	1500
+水汆	syu then	1400
+发大水	faeq dou syu	1500
+
+# --- 2. 地理 ---
+石卵子	zaq loe tsy	1500
+独水墩	doq syu ten	1500
+水塘	syu daon	1400
+河滩	ghou the	1400
+烂泥	le gni	1400
+难泥	ne gni	1400
+蓬尘	bon zen	1400
+梗灰	kan hue	1400
+
+# --- 3. 时令、时间 ---
+大清老早	dou tshin lau tsau	1500
+下昼	gho tseu	1500
+上昼	zaon tseu	1500
+挨年岁边	a gnie se pie	1600
+腊底浜	laeq ti pan	1500
+日逐	gniq zoq	1400
+日朝	gniq tsau	1400
+垂夜快	ze ya khua	1500
+雁头乌	ie deu ou	1500
+夜头晚间	ya deu me kae	1600
+上梅昼	zaon me tseu	1500
+上半日	zaon poe gniq	1500
+下梅昼	gho me tseu	1500
+下半日	gho poe gniq	1500
+先起头	sie chi deu	1500
+后首来	gheu seu le	1500
+后慢来	gheu me le	1500
+矮模样	a mo yan	1500
+号头	ghau deu	1400
+岸日	ngoe gniq	1402
+
+# --- 4. 植物 ---
+寒寒豆	ghoe ghoe deu	1500
+稻柱头	dau zyu deu	1500
+雨麦	yu maq	1400
+生瓜	san ko	1400
+扁蒲	pie bu	1400
+活芦	weq lou	1400
+白活芦	baq weq lou	1500
+辣火	laeq hou	1400
+莴苣笋	ou ciu sen	1500
+蓬哈菜	bon ha tshe	1500
+延延豆	ye ye deu	1500
+老卜	lau poq	1400
+谢菜	zia tshe	1400
+痢痢头花	li li deu ho	1600
+夏花郎	gho ho laon	1500
+石榴	zaq leu	1400
+
+# --- 5. 动物 ---
+扁毛众牲	pie mau tson san	1500
+肌夹	ci kaeq	1500
+众牲	tson san	1400
+羊妈妈	yan ma ma	1500
+猪啰啰	tsyu lou lou	1500
+老孵鸡	lau bu ci	1500
+白乌龟	baq ou ciu	1500
+鸭连连	aeq lie lie	1500
+老虫	lau zon	1400
+老鸦	lau o	1400
+勃鸽	beq keq	1400
+鹦哥	an kou	1400
+象鼻头	zian beq deu	1500
+蝙蝠子	pie foq tsy	1500
+蚕宝宝	zoe pau pau	1500
+结蛛	ciq tsyu	1400
+蚂米	mo mi	1400
+蛐蟮	chioq zoe	1400
+角蜢	koq man	1400
+壁虱	piq seq	1400
+跳蚤	thiau tsau	1400
+暂接	ze tsiq	1400
+游火虫	yeu hou zon	1500
+麦蝴蝶	maq ghou diq	1500
+洋夹	yan kaeq	1400
+井鱼	tsin ng	1400
+金晴鱼	cin zin ng	1500
+厣片	ie phie	1400
+厣水	ie syu	1400
+上立戟	zaon liq ciq	1500
+下立戟	gho liq ciq	1500
+豁水	huaeq syu	1502
+葛鳃	keq se	1400
+甲鱼	kaeq ng	1400
+糠虾	khaon ho	1400
+虾关刀	ho kue tau	1500
+虾蟆	ho mo	1400
+田鸡	die ci	1400
+癞团	la doe	1400
+
+# --- 6. 房屋、器具 ---
+拖畚	thou fen	1500
+墙门间	zian men ke	1500
+矮闼门	a daeq men	1500
+门膛子	men daon tsy	1500
+门腔档	men chiaon taon	1500
+门印子	men in tsy	1500
+抢水闼	tshian syu daeq	1500
+窗盘	tshaon boe	1400
+客堂	khaq daon	1400
+中间	tson cie	1400
+坑棚	khan ban	1400
+晴落管	zin loq kuoe	1500
+庭柱	din zyu	1400
+胡梯	ghou thi	1400
+被风洞	bi fon don	1500
+被头洞	bi deu don	1500
+被档头	bi taon deu	1500
+吊子	tiau tsy	1400
+立桶	liq thon	1400
+矮凳	a ten	1400
+杌子	ngeq tsy	1400
+油盏火	yeu tse hou	1500
+灶镬间	tsau ghoq kae	1500
+碗盏家生	uoe tse ka san	1600
+行灶	ghan tsau	1400
+镬子	ghoq tsy	1400
+镬干盖	ghoq koe ke	1500
+青黏苔	tshin gnie de	1500
+火夹	hou kaeq	1400
+筷箸笼	khua zyu lon	1500
+罩篮	tsau le	1400
+砧墩板	tsen ten pe	1500
+筲箕	sau ci	1400
+刺毛竹	tshy mau tsoq	1500
+节节高	tsiq tsiq kau	1500
+擦板	tshaeq pe	1400
+引线	yin sie	1400
+弦线	ye sie	1400
+线板	sie pe	1400
+硬衬	ngan tshen	1400
+签子	tshie tsy	1400
+失板	seq pe	1400
+滋钻	tsy tsoe	1400
+捻凿	gnie zoq	1400
+黄鱼车	waon ng tsho	1500
+癞团车	la doe tsho	1500
+小三卡	siau se kha	1500
+
+# --- 7. 人品、亲属 ---
+小毛头	siau mau deu	1500
+囡囡	noe noe	1400
+老老头	lau lau deu	1500
+老头子	lau deu tsy	1500
+客边人	khaq pie gnin	1500
+半吊子	poe tiau tsy	1500
+朋友	ben yeu	1400
+书踱头	syu doq deu	1500
+老小姐	lau siau tsia	1500
+二婚头	gni huen deu	1500
+孤孀	kou saon	1400
+水菜	syu tshe	1400
+挖包	uaeq pau	1400
+扒手	bo seu	1400
+三只手	se tseq seu	1500
+雌孵雄	tshy bu yon	1500
+轧姘头	gaeq phin deu	1500
+熟视人	zoq zyu gnin	1500
+娘姨姆姆	gnian yi m m	1600
+阿爹	aeq tia	1400
+好婆	hau bou	1400
+奥婆	au bou	1400
+亲婆	tshin bou	1400
+好亲婆	hau tshin bou	1500
+上代头	zaon de deu	1500
+家小	ka siau	1400
+家主婆	ka tsyu bou	1500
+屋里	oq li	1400
+新妇	sin vu	1400
+外甥	nga san	1400
+娘娘	gnian gnian	1400
+老拖	lau thou	1400
+老末拖	lau meq thou	1500
+末拖	meq thou	1400
+末堂	meq daon	1400
+老拖儿子	lau thou gni tsy	1600
+独养	doq yan	1400
+阿舅	aeq jieu	1400
+阿姨	a yi	1400
+阿姨	aeq yi	1400
+姑娘	kou gnian	1400
+填房	die vaon	1400
+黄泥髈	waon gni paon	1502
+拖油瓶	thou yeu bin	1500
+晚爷	me ya	1400
+伯姆淘里	paq m dau li	1600
+酱缸浪头	tsian kaon laon deu	1600
+享冷头	shian lan deu	1500
+三脚猫	se ciaq mau	1500
+老油条	lau yeu diau	1500
+笨蛋虫	ben de zon	1500
+菜花小姐	tshe ho siau tsia	1600
+王伯伯	waon paq paq	1500
+黄牛肩胛	waon gnieu cie kaeq	1600
+拗壁虎	gnieu piq hou	1501
+百搭	paq taeq	1400
+咕食狗	kou zeq keu	1500
+倒头光	tau deu kuaon	1500
+曲死	chioq sy	1400
+阿曲死	aeq chioq sy	1500
+洋盘	yan boe	1400
+馋痨虫	ze lau zon	1500
+煨灶猫	ue tsau mau	1500
+十三点	zeq se tie	1500
+匠人	zian gnin	1400
+小干儿	siau koe ng	1502
+小娘儿	siau gnian ng	1502
+囡儿	noe ng	1402
+
+# --- 8. 身体 ---
+眼仙人	nge sie gnin	1500
+科浪头	khou laon deu	1500
+头科浪	deu khou laon	1500
+科罗头	khou lou deu	1500
+光浪头	kuaon laon deu	1500
+额角头	ngaq koq deu	1500
+面盘子	mie boe tsy	1500
+面架子	mie ka tsy	1500
+翻斯	fe sy	1400
+眼膛	nge daon	1400
+眼乌珠	nge ou tsyu	1500
+眼泡皮	nge phau bi	1500
+鼻头管	beq deu kuoe	1500
+豁山尖	huaeq se tsie	1500
+后脑瘪潭	gheu nau piq doe	1600
+济团牙子	tsi doe nga tsy	1600
+龅牙	pau nga	1400
+盘牙	boe nga	1400
+超下巴	tshau gho bo	1500
+二下巴	gni gho bo	1500
+阿胡子	aeq ghou tsy	1500
+胡苏	ghou sou	1400
+苏苏	sou sou	1400
+粗苏	tshou sou	1400
+馋唾	ze thou	1400
+肩架	cie ka	1400
+臂把	pi po	1400
+臂把撑子	pi po tshan tsy	1600
+夹腊子	kaeq laeq tsy	1500
+夹腊早	kaeq laeq tsau	1500
+手骱子	seu ga tsy	1500
+节头	tsiq deu	1400
+节掐子	tsiq khaeq tsy	1500
+肋棚骨	leq ban kueq	1500
+奶奶	na na	1400
+脚馒头	ciaq moe deu	1500
+脚踝骨	ciaq kou kueq	1500
+尾巴掌骨	gni po tsan kueq	1600
+身坯	sen phe	1400
+魁格	khue kaq	1401
+魁格	khue keq	1401
+码子	mo tsy	1400
+码坯	mo phe	1400
+赤膊	tshaq poq	1400
+赤骨落	tshaq kueq loq	1500
+雀子斑	tshiaq tsy pe	1500
+软档	ngoe taon	1400
+喉咙	ghoq lon	1400
+鸡肉痱子	ci gnioq be tsy	1602
+
+# --- 9. 病痛、医疗 ---
+寒热	ghoe gniq	1400
+热疖头	gniq tsiq deu	1500
+青胖块	tshin phaon khue	1500
+乌青块	ou tshin khue	1500
+兴核	shin weq	1400
+搿鸭蛋	geq aeq de	1500
+羊癫风	yan tie fon	1500
+羊牵风	yan chie fon	1500
+羊头风	yan deu fon	1500
+吼病	heu bin	1400
+拆疖	tshaq tsiq	1000
+疟子	gniaq tsy	1000
+出痧子	tsheq so tsy	1000
+小肠气	siau zan chi	1000
+绞肠痧	kau zan so	1000
+瘪脶痧	piq lou so	1000
+风疹块	fon tsen khue	1000
+乳蛾	zyu ngou	1000
+偷针眼	theu tsen nge	1000
+猪婆胎	tsyu bu the	1000
+滋水	tsy syu	1000
+滚脓	kuen non	1000
+六节头	loq tsiq deu	1000
+刁嘴	tiau tsyu	1000
+棚脚	ban ciaq	1000
+抓巴眼	tsa po nge	1000
+眯妻眼	mi tshi nge	1000
+豁嘴	huaeq tsyu	1000
+亨头	han deu	1000
+抓手	tsa seu	1000
+羊白头	yan baq deu	1000
+戆大	gaon dou	1000
+打金针	tan cin tsen	1000
+笔进	piq tsin	1000
+
+# --- 10. 衣服穿戴 ---
+马夹	mo kaeq	1000
+短出手	toe tsheq seu	1000
+短袖子	toe zeu tsy	1000
+短打	toe tan	1000
+长出手	tsan tsheq seu	1000
+长袖子	tsan zeu tsy	1000
+两单	lian te	1000
+门襟	men cin	1000
+蔡夫襟	tsha fu cin	1000
+茄瓢领	ga biau lin	1000
+㒼裆裤	moe taon khou	1002
+袖子管	zeu tsy kuoe	1000
+衣裳管	i zaon kuoe	1000
+纽子	ngeu tsy	1000
+围身	yu sen	1000
+围馋	yu ze	1000
+沿条	ye diau	1000
+滚条	kuen diau	1000
+扎底线	tsaeq ti sie	1000
+手巾	seu cyn	1000
+毛巾	mau cin	1000
+嘴套	tsyu thau	1000
+绢头	cioe deu	1000
+挖耳	uaeq gni	1000
+链条	lie diau	1000
+嘴唇膏	tsyu zen kau	1000
+斯的克旧	sy tiq kheq jieu	1000
+纸出	tsy tsheq	1000
+蚂蟥带	mo waon ta	1000
+木屐板	moq jiq pe	1000
+蚌壳棉鞋	ban khoq mie gha	1000
+轧叉	gaeq tsho	1000
+积受罐	tsiq zeu kuoe	1000
+
+# --- 11. 饮食 ---
+饭泡粥	ve phau tsoq	1000
+饭米糁	ve mi se	1000
+饭乳	ve zyu	1000
+面汤水	mie than syu	1000
+薄浪汤	boq laon than	1000
+面衣	mie i	1000
+馒头	moe deu	1000
+小菜	siau tshe	1000
+搛菜	cie tshe	1000
+窝头	ou deu	1000
+线粉	sie fen	1000
+束粉	soq fen	1000
+粉丝	fen sy	1000
+炒米	tshau mi	1000
+果肉	kou gnioq	1000
+花生米	hua san mi	1000
+蟹壳黄	ha khoq huaon	1000
+饧糖	zin daon	1000
+蹄髈	di phaon	1000
+时件	zyu jie	1000
+水铺蛋	syu phu de	1000
+茶叶茶	zo yiq zo	1000
+绞力棒	kau liq baon	1000
+盐齑菜	ye tsi tshe	1000
+冷气肉	lan chi gnioq	1000
+冰肉	pin gnioq	1000
+吃局	chiq jioq	1000
+油蒿气	yeu hau chi	1000
+肉夹气	gnioq kaeq chi	1000
+酸胖气	soe phaon chi	1000
+
+# --- 12. 红白大事 ---
+好日	hau gnieq	1000
+结婚	ciq huen	1000
+讨家婆	thau ka bu	1000
+担盘	te boe	1000
+做舍姆	tsou so mo	1000
+小舍姆	siau so mo	1000
+舍姆娘	so mo gnian	1000
+过世	kou syu	1000
+千年	tshie gnie	1000
+老千年	lau tshie gnie	1000
+七灯	tshia ten	1000
+安拢	oe lon	1000
+大殓	dou lie	1000
+触角棒	tshoq koq baon	1000
+利市饭	li zy ve	1000
+牵度	chie dou	1000
+
+# --- 13. 日常生活 ---
+揩面	kha mie	1000
+捕面旧	bu mie jieu	1000
+骨嘴	kueq tsyu	1000
+常日班	zan zeq pe	1000
+打呃得	tan eq teq	1000
+淴浴	hoq yoq	1000
+孵太阳	bu tha yan	1000
+打昏	tan huen	1000
+困晏朝	khuen e tsau	1000
+困出忽	khuen tsheq hueq	1000
+开夜车	khe ya ciu	1000
+
+# --- 14. 商业、职业 ---
+铜钿	don die	1000
+角子	koq tsy	1000
+戥盘秤	ten boe tshen	1000
+扎秤	tsaeq tshen	1000
+秤砣	tshen dou	1000
+盘缠	boe zoe	1000
+盘费	boe fi	1000
+衣装店旧	i tsaon tie jieu	1000
+烟纸店	ie tsy tie	1000
+肉墩头	gnioq ten deu	1000
+肉砧墩	gnioq tsen ten	1000
+混堂	huen daon	1000
+稳堂	uen daon	1000
+栈房	ze vaon	1000
+骗秤	phie tshen	1000
+老虎灶	lau hou tsau	1000
+小开	siau khe	1000
+兑开	de khe	1000
+黄鱼头	huaon yu deu	1000
+
+# --- 15. 文化、教育 ---
+零汤团	lin than doe	1000
+砚瓦	gnie ngo	1000
+砚台	gnie the	1000
+墨坨坨	meq dou dou	1000
+赖学	la ghoq	1000
+笔脚	piq ciaq	1000
+边帮	pie paon	1000
+单竖人	te syu zen	1000
+单眼人	te nge zen	1000
+双竖人	saon syu zen	1000
+双眼人	saon nge zen	1000
+竹篱头	tsoq li deu	1000
+台板	the pe	1000
+带草	ta tshau	1000
+
+# --- 16. 娱乐、游戏 ---
+勃勿倒	beq veq tau	1000
+洋囡囡	yan noe noe	1000
+鹞子	yau tsy	1000
+叛猛猛	boe man man	1000
+捉猛猛	tsoq man man	1000
+削水片	siaq syu phie	1000
+绢踢	cioe thiq	1000
+菱角	lin koq	1000
+贱骨头	zie kueq deu	1000
+捉帖子	tsoq thiq tsy	1000
+挑绷绷	thiau pan pan	1000
+谜谜子	mi mi tsy	1000
+牵线木人头	chie sie moq zen deu	1000
+木人头戏	moq zen deu shi	1000
+摇荡鼓	yau thaon kou	1000
+风风转	fon fon tsoe	1000
+呼脸子	hou lie tsy	1000
+荡湖船	thaon ghou zoe	1000
+千跟朵	tshie ken tou	1000
+豁虎跳	huaeq hou thiau	1000
+趟趟板	thaon thaon pe	1000
+秋千	tsheu tshie	1000
+荡千千	thaon tshie tshie	1000
+横东道	wan ton dau	1000
+摸彩	moq tshe	1000
+汤锣	than lou	1000
+说书	se syu	1000
+说书先生	se syu sie san	1000
+大书	dou syu	1000
+小书	siau syu	1000
+单档	te taon	1000
+剪书	tsie syu	1000
+陷壁书旧	ye piq syu jieu	1000
+弄堂书	lon daon syu	1000
+噱头	shiuq deu	1000
+肉里噱	gnioq li shiuq	1000
+外插花	nga tshaeq hua	1000
+
+# --- 17. 位置 ---
+里向	li shian	1000
+外头	nga deu	1000
+外势	nga syu	1000
+近段	jin doe	1000
+门前	men zie	1000
+眼门前	nge men zie	1000
+地浪	di laon	1000
+地浪向	di laon shian	1000
+边浪	pie laon	1000
+半边	poe pie	1000
+边边浪	pie pie laon	1000
+
+# --- 18. 代词 ---
+俚倷	li ne	1000
+唔倷	n ne	1000
+唔笃	n toq	1000
+俚笃	li toq	1000
+陆个	loq kou	1000
+啥末	sa meq	1000
+啥个	sa kou	1000
+哀个	e kou	1000
+该个	ke kou	1000
+弯个	ue kou	1000
+归个	ciu kou	1000
+搿个	paq kou	1000
+搿搭	paq taeq	1000
+搿丈	paq za	1000
+哀丈	e za	1000
+哀实梗	e zeq kan	1000
+弯丈	ue za	1000
+捺亨	naeq han	1000
+作啥	tsoq sa	1000
+几化	ci ho	1000
+哀搭	e taeq	1500
+弯搭	ue taeq	1500
+归搭	kue taeq	1500
+该搭	ke taeq	1500
+啥人	sa gnin	1500
+啥物事	sa meq zy	1500
+实梗	zeq kan	1500
+啥体	sa thi	1500
+
+# ======== 二、常用动词、形容词 ========
+
+# --- [p] ---
+摆平	pa bin	1000
+扳驳	pe poq	1000
+变死	pie sy	1000
+搬场	poe zan	1000
+不称不光	peq tshen peq kuan	1000
+
+# --- [pʰ] ---
+批开	phi khe	1000
+派赖	pha la	1000
+撇脱	phiq theq	1000
+撇清	phiq tshin	1000
+
+# --- [b] ---
+牌潮	ba zau	1100
+蹩脚	biq ciaq	1000
+
+# --- [m] ---
+马健健	mo jie jie	1000
+猛门	man men	1000
+木觉	moq kau	1000
+
+# --- [f] ---
+翻攻	fe kon	1000
+放生	faon san	1000
+发松	faeq son	1000
+发噱	faeq shiuq	1000
+
+# --- [v] ---
+烦难	ve ne	1000
+服帖	voq thiq	1000
+
+# --- [t] ---
+抵配	ti phe	1000
+多嫌	tou ye	1000
+兜气	teu chi	1000
+对庄	te tsaon	1000
+对景	te cin	1000
+端整	toe tsen	1000
+打葛	tan keq	1000
+登样	ten ian	1000
+等穿	ten tshoe	1000
+搭浆	taeq tsian	1000
+搭煞	taeq saeq	1000
+搭界	taeq ka	1000
+搭搁	taeq koq	1000
+笃定	toq din	1000
+
+# --- [tʰ] ---
+拖大	thou dou	1000
+讨葛	thau keq	1000
+推板	the pe	1000
+推头	the deu	1000
+吞痧	then so	1000
+托熟	thoq zoq	1000
+脱力	theq liq	1000
+
+# --- [d] ---
+停当	din taon	1000
+独幅	doq foq	1000
+
+# --- [n] ---
+拿摩	no mo	1000
+
+# --- [l] ---
+离命	li min	1000
+老掉	lau diau	1000
+老鬼	lau ciu	1000
+老交	lau kau	1000
+老眼	lau nge	1000
+老硬	lau ngan	1000
+来三	le sa	1000
+来事	le zy	1000
+连牵	lie chie	1000
+狼抗	laon khaon	1000
+领盆	lin ben	1000
+乐脉	yau maq	1000
+乐得	yau teq	1000
+落乔	loq jiau	1000
+粒切	liq tshiq	1000
+
+# --- [ts] ---
+济糟	tsi tsau	1000
+济约	tsi iaq	1000
+济滚	tsi kuen	1000
+左凑	tsi tsheu	1000
+抓巴	tsa po	1000
+走破	tseu phu	1000
+走动	tseu don	1000
+扎顿	tsaeq ten	1000
+扎制	tsaeq tsyu	1000
+扎劲	tsaeq cin	1000
+酌乖	tsaq kua	1000
+酌货	tsaq hou	1000
+酌敛	tsaq lie	1000
+酌趣	tsaq tshi	1000
+作坝	tsoq po	1000
+作死	tsoq sy	1000
+节作	tsiq tsoq	1000
+接生旧	tsiq san jieu	1000
+
+# --- [tsʰ] ---
+扯晓	tsha shiau	1000
+搀手旧	tshe seu jieu	1000
+睬心	tshe sin	1000
+穿绷	tshoe pan	1000
+称手	tshen seu	1000
+拆落	tshaq loq	1000
+拆蚀	tshaq zeq	1000
+触祭	tshoq tsi	1000
+触睬	tshoq tshe	1000
+触气	tshoq chi	1000
+触腔	tshoq chian	1000
+促掐	tshoq khaeq	1000
+出道	tsheq dau	1000
+出趟	tsheq thaon	1000
+出行	tsheq ghan	1000
+
+# --- [s] ---
+司海	sy he	1000
+舒齐	syu zi	1000
+死腔	sy chian	1000
+写意	sia i	1000
+收捉	seu tsoq	1000
+鲜爆	sie pau	1000
+算小	soe siau	1000
+杀爬	saeq bo	1000
+杀辣	saeq laeq	1000
+杀念	saeq gnie	1000
+杀克	saeq kheq	1000
+失添	seq thie	1000
+惜福	siq foq	1000
+宿笃	seu toq	1000
+
+# --- [z] ---
+上腔	zan chian	1000
+着底	tsaq ti	1000
+着落	tsaq loq	1000
+实室	zeq seq	1000
+
+# --- [tɕ] ---
+寄名	ci min	1000
+介乎	ka ghou	1000
+叫应	ciau in	1000
+见气	cie chi	1000
+见轻	cie chin	1000
+结毒	ciq doq	1000
+结足	ciq tsoq	1000
+激讲	ciq kaon	1000
+
+# --- [tɕʰ] ---
+欺满	chi moe	1000
+欺苦	chi khou	1000
+气数	chi sou	1000
+牵扳	chie pe	1000
+牵记	chie ci	1000
+轻泡	chin phau	1000
+吃价	chiq ka	1000
+
+# --- `[dʑ]`（续） ---
+骑跨	chiau kho	1400
+
+# --- `[ȵ]` ---
+饶让	gniau gnian	1400
+腻脂	gni tsyu	1400
+热昏	gniq huen	1400
+
+# --- `[ɕ]` ---
+希讶	shi ia	1400
+
+# --- `[j]` ---
+嫌鄙	ye pi	1400
+远浜	yoe pan	1400
+
+# --- `[k]` ---
+觉搭	koq taeq	1500
+过门	kou men	1400
+顾怜	kou lie	1400
+交差	kau tsho	1400
+讲张	kaon tsan	1400
+刮句	kuaeq ciu	1400
+割割列列	keq keq liq liq	1600
+
+# --- `[kʰ]` ---
+苦恼	khou nau	1400
+看相	khoe sian	1400
+
+# --- `[g]` ---
+搞花	kau ho	1400
+搞落	kau loq	1400
+轧实	gaeq zeq	1400
+轧翘	gaeq jiau	1400
+
+# --- `[ŋ]` ---
+软川	ngoe tshoe	1400
+硬做	ngan tsou	1400
+硬张	ngan tsan	1400
+硬枪	ngan tshian	1400
+硬枉	ngan uaon	1400
+
+# --- `[h]` ---
+花搭	ho taeq	1400
+吼思	heu sy	1400
+海伟	he we	1400
+豁边	huaeq pie	1400
+豁燥	huaeq sau	1400
+
+# --- `[ɦ]` ---
+胡调	ghou diau	1400
+豪燥	ghau sau	1400
+回头	we deu	1400
+活灵	weq lin	1400
+活络	weq loq	1400
+活里活络	weq li weq loq	1600
+
+# --- `[∅]` ---
+衣齐	i zi	1400
+乌苏	ou sou	1400
+搤空	aeq khon	1400
+奥糟	au tsau	1400
+懊门痛	au men thon	1500
+懊捞	au lau	1400
+埃理	e li	1400
+厌气	ie chi	1400
+厌摸	ie moq	1400
+安逸	oe yiq	1400
+枉空	uaon khon	1400
+阴损	in sen	1400
+隐泻	in sia	1400
+翁肿	on tson	1400
+挖掐	uaeq khaeq	1400
+恶掐	oq khaeq	1400
+
+# ======== 三、熟语 ========
+
+# --- （1）动宾结构 ---
+磨夜作	mou ya tsoq	1500
+碰极令牌	ban ji lin ba	1501
+碰极令牌	phan ji lin ba	1501
+咬牙子印	ngau nga tsy in	1500
+落篷	loq bon	1500
+做人家	tsou gnin ka	1500
+摆炮	pa phau	1400
+扳皵丝	pe tsiaq sy	1502
+拔脚底看	baeq ciaq ti khoe	1600
+拔苗头	baeq miau deu	1500
+别苗头	biq miau deu	1500
+卖野人头	ma ya gnin deu	1600
+骂太平山门	mo tha bin se men	1700
+倒扳帐	tau pe tsan	1500
+吊心境	tiau sin cin	1500
+担肩架	te cie ka	1500
+点戏	tie shi	1400
+打探动	tan thoe don	1500
+打绕帐	tan gniau tsan	1500
+打过门	tan kou men	1500
+打葛伦	tan keq len	1500
+打回复阵	tan we foq zen	1600
+打滑塔	tan waeq thaeq	1500
+拖鞋皮	thou gha bi	1500
+讨虚头	thau shiu deu	1500
+敲叉袋底	khau tsho de ti	1600
+触壁脚	tshoq piq ciaq	1500
+触浮尸	tshoq veu syu	1500
+蜀冷拳	zoq lan jioe	1500
+起爆头	chi pau deu	1500
+吃牌头	chiq ba deu	1500
+吃豆腐	chiq deu vu	1500
+吃钝头	chiq den deu	1500
+吃老卜干	chiq lau poq koe	1600
+吃老卜干饭	chiq lau poq koe ve	1700
+吃老泡	chiq lau phau	1500
+吃生米饭	chiq san mi ve	1600
+吃生人脑子	chiq san gnin nau tsy	1700
+吃肉饭	chiq gnioq ve	1500
+吃夹档	chiq kaeq taon	1500
+吃开口饭	chiq khe kheu ve	1600
+吃险饭	chiq shie ve	1500
+吃搁头	chiq goq deu	1500
+吃下叶	chiq gho yiq	1500
+戳眼乌珠	tshoq nge ou tsyu	1600
+出披头	tsheq phi deu	1500
+出戏法	tsheq shi faeq	1500
+出苦相	tsheq khou sian	1500
+出空身体	tsheq khon sen thi	1600
+出屋儿	tsheq ueq gni	1501
+卸肩架	sia cie ka	1500
+收末位	seu meq we	1500
+收骨头	seu kueq deu	1500
+扇小扇子	soe siau soe tsy	1600
+相笼管	sian lon kuoe	1500
+塞松香	se son shian	1500
+说死话	seq sy wo	1500
+说眠话	seq mie wo	1500
+上心事	zaon sin zy	1500
+嚼白蛆	ziaq baq tshi	1500
+听壁脚	thin piq ciaq	1500
+调枪花	diau tshian ho	1500
+踏杀蚂蚁	daeq saeq mo gni	1600
+量地皮	lian di bi	1500
+做头颈	tsou deu cin	1500
+做手脚	tsou seu ciaq	1500
+做凶人头	tsou shion gnin deu	1600
+做花手心	tsou ho seu sin	1600
+照牌头	tsau ba deu	1500
+着湿布衫	tsaq seq pu se	1600
+酌面子	tsaq mie tsy	1500
+接冷嘴	tsiq lan tsy	1500
+捉冷次	tsoq lan tshy	1500
+铲饭乳	tshe ve zyu	1500
+抢三十	tshian se zeq	1500
+插蜡烛	tshaeq laeq tsoq	1500
+抢羹饭	tshian kan ve	1500
+骑两头马	ji lian deu mo	1600
+掮木梢	jie moq sau	1500
+香鼻头	shian beq deu	1500
+关心境	kue sin cin	1500
+赶白雀	koe baq tshiaq	1500
+讲斤头	kaon cin deu	1500
+夹苗头	kaeq miau deu	1500
+轧苗头	gaeq miau deu	1500
+敲竹杠	khau tsoq kaon	1500
+开伙仓	khe hou tshaon	1500
+看冷铺	khoe lan phou	1500
+看山色	khoe se seq	1500
+看人头	khoe gnin deu	1500
+看野眼	khoe ya nge	1500
+看隔壁戏	khoe kaq piq shi	1600
+搞百叶结	kau paq yiq ciq	1600
+掼纱帽	gue so mau	1500
+咬手	ngau seu	1400
+瞎缠三官经	haeq zoe se kuoe cin	1700
+豁翎子	huaeq lin tsy	1500
+横戳枪	wan tshoq tshian	1500
+呒淘成	m dau zen	1500
+呒捺亨	m naeq han	1500
+呒趣相	m tshi sian	1500
+呒清头	m tshin deu	1500
+呒说法	m seq faeq	1500
+呒介事	m ka zy	1500
+
+# --- （2）其他结构 ---
+上手大	zaon seu dou	1500
+抓勒巴	tso leq po	1500
+本作里货色	pen tsoq li hou seq	1700
+百屑失	paq siq seq	1500
+憋房小姐	piq vaon siau tsia	1600
+劈虚当中	phiq shiu taon tson	1600
+发极蹦	faeq jiq pon	1500
+极发蹦	jiq faeq pon	1500
+勿连牵	feq lie chie	1500
+勿色头	feq seq deu	1500
+勿上台面	feq zaon de mie	1600
+勿入调	feq zeq diau	1500
+勿习上	feq ziq zaon	1500
+饭榔头	ve laon deu	1500
+带脚戏	ta ciaq shi	1500
+短棺材	toe kuoe ze	1500
+打气滚团	tan chi kuen doe	1600
+灯草灰	ten tshau hue	1500
+搭搭沛	taeq taeq phe	1500
+得得动	teq teq don	1500
+跌失铺盖	tiq seq phou ke	1600
+角翘	koq chiau	1401
+讨惹厌	thau za ie	1500
+天开眼	thie khe nge	1500
+偷屎乖	theu sy kua	1500
+贪财乌龟	thoe ze ou ciu	1600
+脱底棺材	theq ti kuoe ze	1600
+度死日	dou sy gniq	1500
+断链条猢狲	doe lie diau weq sen	1700
+定头货	din deu hou	1500
+路路反	lou lou fe	1500
+喇叭腔	laeq pa chian	1500
+老百晓	lau paq shiau	1500
+老虎肉	lau hou gnioq	1500
+连刀切	lie tau tshiq	1500
+立勿直	liq feq zeq	1500
+尖屁股	tsie phi kou	1500
+精打光	tsin tan kuaon	1500
+趁嘴甩	tshen tsy huaeq	1500
+冲口出	tshon kheu tsheq	1500
+拆家败	tshaq ka ba	1500
+屎裤子	sy khou tsy	1500
+消地光	siau di kuaon	1500
+小乐胃	siau loq we	1500
+小儿科	siau er khou	1500
+杀千刀	saeq tshie tau	1500
+蛇蜕壳	zo thou khoq	1500
+朝南坐	tsau noe zou	1500
+朝南闲话	tsau noe ghe wo	1600
+上场昏	zaon zan huen	1500
+上场晕	zaon zan huen	1500
+蜀着法	zoq zaq faeq	1500
+碰着法	ban zaq faeq	1500
+鸡头瘟	ci deu uen	1500
+鬼讨好	ci thau hau	1500
+鬼画符	ci wo vu	1500
+见目量	cie moq lian	1500
+脚脚占	ciaq ciaq tsoe	1500
+轻骨头	chin kueq deu	1500
+穷兵浜	jon pin pan	1500
+抡勿开	len feq khe	1500
+棉花耳朵	mie ho gni tou	1600
+牛吃蟹	gnieu chiq ha	1500
+娘娘腔	gnian gnian chian	1500
+人中吊	gnin tson tiau	1500
+逆面冲	gniq mie tshon	1500
+假花头	ka ho deu	1500
+拣落剩	cie loq zen	1500
+干狗屎	koe keu sy	1500
+夹和金刚经	kaeq ghou cin kaon cin	1700
+夹屎硬	kaeq sy ngan	1500
+夹手帐	kaeq seu tsan	1500
+夹篱撑	kaeq li tshan	1500
+夹肝胀	kaeq koe tsan	1500
+窠里反	khou li fe	1500
+空心汤团	khon sin thaon doe	1600
+掐脱头葛苍蝇	khaeq theq deu keq tshaon in	1700
+眼搭花	nge taeq ho	1500
+眼涨	nge tsan	1400
+额角头浪葛块	ngaq koq deu laon keq khue	1700
+好弄打	hau lon tan	1500
+吓呆松鼠	haq nge son tshyu	1600
+霍霍窜	hoq hoq tshoe	1500
+下原虚	gho gnioe shiu	1500
+还魂痛	we wen thon	1500
+混笼统	wen lon thon	1500
+暗毒老虎	oe doq lau hou	1600
+咽勿落	iq feq loq	1500
+鸭屎臭	aeq sy tsheu	1500
+恶死做	oq sy tsou	1500
+一拍辣	iq phaq laeq	1500
+一对带拉苏	iq te ta la sou	1700
+一络匀	iq loq yun	1500
+一只袜统管	iq tseq maeq thon kuoe	1700
+一只裤脚管	iq tseq khou ciaq kuoe	1700
+一脚去	iq ciaq chi	1500
+跌搭□	tiq taeq	1000
+大脚膀	dou ciaq paon	1000
+大脚髈	dou ciaq paon	1502
+
+# --- （二） ---
+一塌刮子	iq thaeq kuaeq tsy	1500
+板板六十四	pe pe loq zeq sy	1700
+板面落孔	pe mie loq khon	1600
+半二勿三	poe gni feq se	1600
+半二勿来三	poe gni feq le se	1700
+本命心肝	pen min sin koe	1600
+百葛烂皱	paq keq le tseu	1600
+喷司门劲	phen sy men cin	1600
+拔脚屁股	baeq ciaq phi kou	1600
+猫抓七抓	mau tso tshiq tso	1600
+毛手塌脚	mau seu thaeq ciaq	1600
+墨腾出黑	meq den tsheq heq	1600
+方楞出角	faon len tsheq koq	1600
+放心托胆	faon sin thoq te	1600
+风云气色	fon yun chi seq	1600
+勿着牢刀	feq zaq lau tau	1600
+多说三话	tou seq se wo	1600
+跌搭四冲	tiq taeq sy tshon	1600
+老三老四	lau se lau sy	1600
+私弊夹帐	sy bi kaeq tsan	1600
+死心掉落	sy sin diau loq	1600
+细摸细相	si moq si sian	1600
+三角六凑	se koq loq tsheu	1600
+杀杀辣辣	saeq saeq laeq laeq	1600
+说风说水	seq fon seq syu	1600
+说过嚣过	seq kou shiau kou	1600
+神志胡志	zen tsyu ghou tsyu	1600
+贼皮塌脸	zeq bi thaeq lie	1600
+贼骨牵牵	zeq kueq chie chie	1600
+实乎实事	zeq ghou zeq zy	1600
+十恶不赦	zeq oq peq so	1600
+结葛罗多	ciq keq lou tou	1600
+翘嘴笃舌	chiau tsy toq zeq	1600
+绕脚勿清	zau ciaq feq tshin	1600
+绕脚勿清	gniau ciaq feq tshin	1600
+血淋带滴	shiuq lin ta tiq	1600
+过桥拔桥	kou jiau baeq jiau	1600
+狗皮倒灶	keu bi tau tsau	1600
+关门落闩	kue men loq soe	1600
+各奇各色	koq ji koq seq	1600
+敲钉转脚	khau tin tsoe ciaq	1600
+哭出拉乌	khoq tsheq la ou	1600
+呆头木息	nge deu moq siq	1600
+眼白丁倒	nge baq tin tau	1600
+碍手扳脚	nge seu pe ciaq	1600
+灰尘白蓬	hue zen baq bon	1600
+昏头七晓	huen deu tshiq shiau	1600
+吓急抖抖	haq ciq teu teu	1600
+黑踢袜搭	heq thiq maeq taeq	1600
+下二三转	gho gni se tsoe	1600
+横阔竖大	wan khueq zyu dou	1600
+横天倒地	wan thie tau di	1600
+行情行事	ghan zin ghan zy	1600
+红白团串	ghon baq doe tshoe	1600
+依头顺脑	i deu zen nau	1600
+哇哇抓抓	ua ua tso tso	1600
+桠拉勿出	o la feq tsheq	1600
+冤枉孽障	ioe uaon gniq tsan	1600
+阿猫阿狗	aeq mau aeq keu	1600
+一排连牵	iq ba lie chie	1600
+一带勿带	iq ta feq ta	1600
+一脱一样	iq theq iq yan	1600
+一脱一式样	iq theq iq seq yan	1700
+一脚落手	iq ciaq loq seu	1600
+一刮两响	iq kuaeq lian shian	1600
+呒白呒事	m baq m zy	1600
+呒天野地	m thie ya di	1600
+
+# --- （三） ---
+七石缸门里大	tshiq zaq kaon men li dou	1500
+七梗八十调	tshiq kan poq zeq diau	1500
+赤脚地皮光	tshaq ciaq di bi kuaon	1500
+打耳光勿放	tan gni kuaon feq faon	1500
+杀人带脱耳朵	saeq gnin ta theq gni tou	1500
+热气换冷气	gniq chi woe lan chi	1500
+快刀热手巾	khua tau gniq seu cin	1500
+挨着勿如轮着	a zaq feq zy len zaq	1500
+骗杀人勿偿命	phie saeq gnin feq zaon min	1700
+碰鼻头转弯	ban beq deu tsoe ue	1700
+白墙头浪刷白水	baq zian deu laon saeq baq syu	1700
+买仔炮仗拨别人放	ma tsy phau tsan peq biq gnin faon	1700
+买块豆腐撞撞杀	ma khue deu vu zaon zaon saeq	1700
+蚂蝗叮螺蛳	mo waon tin lou sy	1700
+呒手抓路	m seu tso lou	1600
+呒事端端	m zy toe toe	1600
+门门勿落空	men men feq loq khon	1700
+反装门印子	fe tsaon men in tsy	1700
+带累乡邻吃薄粥	ta le shian lin chiq boq tsoq	1700
+胆大勿放心	te dou feq faon sin	1700
+打碎水缸洇过去	tan se syu kaon in kou chi	1700
+钉头碰铁头	tin deu ban thiq deu	1700
+冬瓜缠勒茄门里	ton ko zoe leq ga men li	1700
+丢脱木排撩筅帚	teu theq moq ba liau sie tseu	1700
+袋袋碰着布	de de ban zaq pou	1700
+铜钿眼里千跟朵	don die nge li tshie ken tou	1700
+突脱下巴	deq theq gho po	1600
+突脱面颊骨	deq theq mie kaeq kueq	1700
+老皮脓滚疮	lau bi non kuen tshaon	1700
+老卜勿当菜	lau poq feq taon tshe	1700
+老鬼失僻	lau ci seq phiq	1600
+烂木头汆勒一浜斗	le moq deu tshoe leq iq pan teu	1700
+两好合一好	lian hau gheq iq hau	1700
+拎错秤纽绳	lin tshou tshen gnieu zen	1700
+临时上轿穿耳朵	lin zy zaon jiau tshoe gni tou	1700
+六节头帮忙	loq tsiq deu paon maon	1700
+借脚上家头	tsia ciaq zaon ka deu	1700
+装杀鹅头鸭颈颈	tsaon saeq ngou deu aeq cin cin	1700
+炒虾等勿及红	tshau ho ten feq jiq ghon	1700
+趁汤下面	tshen thaon gho mie	1600
+趁水踏沉船	tshen syu daeq zen zoe	1700
+青肚皮猢狲	tshin dou bi weq sen	1700
+狮子大开口	sy tsy dou khe kheu	1700
+死蛇摒僵团劲	sy zo pin cian doe cin	1700
+生病入搭鬼商量	san bin zeq taeq ci saon lian	1700
+伸好后脚	sen hau gheu ciaq	1600
+湿手捏仔干面饽	seq seu gniaq tsy koe mie poq	1700
+说着风就扯篷	seq zaq fon zeu tsho bon	1700
+自肉自痛	zy gnioq zy thon	1600
+顺风篷扯足	zen fon bon tsho tsoq	1700
+贼咬一口烂入骨	zeq ngau iq kheu le zeq kueq	1700
+拾勒篮里就是菜	zeq leq le li zeu zy tshe	1700
+拾下巴涎	zeq gho po ze	1600
+救仔田鸡饿杀蛇	cieu tsy die ci ngou saeq zo	1700
+气过仔河界	chi kou tsy ghou ka	1700
+吃素碰着月大	chiq sou ban zaq ngeq dou	1700
+强头擘耳朵	jian deu paq gni tou	1700
+捏鼻头做梦	gniaq beq deu tsou mon	1700
+捏牢骰门勿用刀	gniaq lau deu men feq yon tau	1700
+香火赶出和尚	shian hou koe tsheq ghou zaon	1700
+盐钵头里出蛆	yie peq deu li tsheq tshi	1700
+家眼勿见野眼见	ka nge feq cie ya nge cie	1700
+关亡讨口气	kue maon thau kheu chi	1700
+该仔和尚骂贼秃	ke tsy ghou zaon mo zeq thoq	1700
+夹忙头里髈牵筋	kaeq maon deu li phaon chie cin	1700
+夹忙头里炒螺蛳	kaeq maon deu li tshau lou sy	1700
+抠心挖肚肠	kheu sin uaeq dou zan	1700
+口眼勿闭	kheu nge feq pi	1600
+哭也呒不眼泪	khoq ghaeq m peq nge le	1700
+茄勒前八尺	ga leq zie poq tshaq	1700
+陷仔米囤饿杀	ye tsy mi den ngou saeq	1700
+鹅食盆里鸭插嘴	ngou zeq ben li aeq tshaeq tsyu	1700
+牙子磨磨尖	nga tsy mou mou tsie	1700
+牙子作作齐	nga tsy tsoq tsoq zi	1700
+牙齿要当阶沿石	nga tshyu iau taon ka ye zaq	1700
+眼乌珠地牌式	nge ou tsyu di ba seq	1700
+硬装斧头柄	ngan tsaon fu deu pin	1700
+瞎猫拖死老虫	haeq mau thou sy lau zon	1700
+喉咙三板响	gheu lon se pe shian	1700
+猢狲扒肚肠	weq sen bo dou zan	1700
+猢狲月拾着姜	weq sen ngeq zeq zaq cian	1700
+扯屎甩烂泥	tsho sy huaeq le gni	1700
+会捉老虫猫勿叫	we tsoq lau zon mau feq ciau	1700
+一屁弹着	iq phi de zaq	1600
+一拍朏缝	iq phaq khou von	1601
+一拍胳缝	iq phaq kaeq von	1600
+一马吃一马	iq mo chiq iq mo	1700
+一蟹吃一蟹	iq ha chiq iq ha	1700
+一点一划	iq tie iq waeq	1600
+一烙铁烫平	iq loq thiq thaon bin	1700
+一筅帚豁杀十八只蟑螂	iq sie tseu huaeq saeq zeq poq tseq tsaon laon	1700
+一丈水退脱八尺	iq zan syu the theq poq tshaq	1700
+一拳来一脚去	iq jioe le iq ciaq chi	1700
+一个螺蛳顶个壳	iq keq lou sy tin keq khoq	1700
+五筋哼六筋	ng cin hen loq cin	1700
+蛮蛮大葛水花，捞起来一只糠虾	me me dou keq syu hua lau chi le iq tseq khaon ho	1000
+佛实梗敬，贼实梗防	veq zeq kan cin zeq zeq kan baon	1000
+笃笃转，聚聚转	toq toq tsoe zi zi tsoe	1000
+太湖里勿死，死勒央沟里	tha ghou li veq sy sy leq ian keu li	1000
+摊得开，卷得拢	the teq khe cioe teq lon	1000
+探脱帽子，呒不脑子	thoe theq mau tsy m peq nau tsy	1000
+头颈绝细独想触祭	deu cin ziq si doq sian tshoq tsi	1000
+踏一脚，污一脚	daeq iq ciaq ou iq ciaq	1000
+老鬼不脱手，脱手不老鬼	lau ciu peq theq seu theq seu peq lau ciu	1000
+六月债，还得快	loq ngeq tsa ghe teq kha	1000
+猪头肉，三勿精	tsyu deu gnioq sa veq tsin	1000
+嘴里滴搭，腰里悉煞	tsyu li tiq taeq iau li siq saeq	1000
+初一橹，月半一橹	tshou iq lou ngeq poe iq lou	1000
+千拣万拣，拣着个猪头瞎眼	tshie ke me ke ke tsaq kou tsyu deu haeq nge	1000
+亲兄弟，明算帐	tshin shion di men soe tsan	1000
+七颠八倒，廿五送灶	tshia tie poq tau gnia ou son tsau	1000
+三刀蜀勿热四刀勿出血	sa tau zoq veq zeq sy tau veq tsheq shiuq	1000
+三对头，六对面	sa te deu loq te mie	1000
+三百日浪荡，六十日赶忙	sa paq zeq laon thaon loq so zeq koe maon	1000
+身浪软披披，屋里呒不夜米饭	sen laon ngoe phi phi ueq li m peq ya mi ve	1000
+城砖甩上来，只当拜年帖子	zen tsoe huaeq zan le tseq taon pa gnie thiq tsy	1000
+长一码，大一码	tsan iq mo dou iq mo	1000
+十得咕，廿四咕	so teq kou gnia sy kou	1000
+十句九笃落，一句呒着落	so ciu cieu toq loq iq ciu m tsaq loq	1000
+桥归桥，路归路	jiau ciu jiau lou ciu lou	1000
+儿子勿养耽搁老娘	gni tsy veq yan te koq lau gnian	1000
+人搀仔勿走，鬼搀仔直奔	zen tshe tsy veq tseu ciu tshe tsy zeq pen	1000
+日勿做，夜摸索	zeq veq tsou ya moq soq	1000
+日图三顿，夜图一忽	zeq dou sa ten ya dou iq hueq	1000
+亦做师娘亦做鬼	yiq tsou sy gnian yiq tsou ciu	1000
+搁落取，一淘死	koq loq tshi iq dau sy	1000
+眼睛一只，望到平望八坼	nge tsin iq tseq maon tau bin maon poq tshaq	1000
+眼泪簌落落，两头掉勿落	nge li soq loq loq lian deu diau veq loq	1000
+鞋子勿着，落个样	gha tsy veq tsaq loq kou ian	1000
+乌勿三，白勿四	ou veq sa baq veq sy	1000
+挨上门，自掇凳	a zan men zy teq ten	1000
+扯勿着，搭勿够	tsha veq tsaq taeq veq keu	1000
+赚着一筷儿	ze zaq iq khua ng	1502
+
+# ======== 四、歇后语 ========
+
+# --- （无小节） ---
+麻将牌突勒河里——牌潮	mo tsian ba deq leq ghou li ba zau	1000
+背心浪挨拉胡琴——挨也挨勿着	pe sin laon a la ghou jin a gha a veq tsaq	1700
+壁虎子葛尾巴——节节活	piq hou tsy keq gni po tsiq tsiq weq	1700
+婆新妇戴孝——呒工夫	bou sin vu ta shiau m kon fu	1700
+鼻头浪挂鲞鱼——嗅鲞	beq deu laon ko sian ng shieu sian	1700
+枇杷叶面孔——一面光，一面毛	biq bo yiq mie khon iq mie kuan iq mie mau	1700
+眯妻眼望太湖——一片白	mi tshi nge maon tha ghou iq phie baq	1700
+迷露里摇船——勿知东西南北	mi lou li yau zoe veq tsyu ton si na poq	1700
+门槛浪葛鸭蛋——滚出滚进勿定	men khe laon keq aeq de kuen tsheq kuen tsin veq din	1700
+陌生人吊孝——死人肚里得知	maq san gnin tiau shiau sy zen tou li teq tsyu	1700
+沐泰山葛冻疮药——一扫光	moq tha se keq ton tshaon yaq iq sau kuan	1700
+木渎鼓手——一套头	moq doq kou seu iq thau deu	1100
+木匠吊线——一眼开眼闭	moq zian tiau sie iq nge khe nge pi	1600
+枫桥打听米价——准足	fon jiau tan thin mi ka tsen tsoq	1700
+饭店里委葱——明吃亏	ve tie li ue tshon men chiq chiu	1700
+坟浪上新棺人——死出风头	ven laon zaon sin kuoe gnin sy tsheq fon deu	1700
+打麦碰着落雨——难收场	tan maq ban zaq loq yiu ne seu zan	1700
+灯草做拐杖——勿作柱	ten tshau tsou kua zan veq tsoq zyu	1700
+汤罐里笃鸭——独出张嘴	thaon kuoe li toq aeq doq tsheq tsan tsyu	1700
+土地庙前的旗杆——独一根	thou di miau zie tiq ji koe doq iq ken	1700
+大年夜看历本——呒不日脚	dou gnie ya khoe liq pen m peq zeq ciaq	1700
+次脚布揩面——勿分上下	tshy ciaq pou kha mie veq fen zan shia	1700
+豆腐架子——压勿起	deu vu ka tsy aq veq chi	1600
+豆腐衣包灯挂——一戳就穿	deu vu i pau ten ko iq tshoq zeu tshoe	1700
+台子底下打拳——出手勿高	de tsy ti gho tan jioe tsheq seu veq kau	1700
+唐伯虎叫船——叫到哪里就哪里	daon paq hou ciau zoe ciau tau na li zeu na li	1700
+额头角头浪顶扁担——头挑	ngaq deu koq deu laon tin pie te deu thiau	1700
+芦席浪爬到地浪——勿相上下	lou ziq laon bo tau di laon veq sian zan shia	1700
+老寿星插草标——卖老	lau zeu sin tshaeq tshau piau ma lau	1700
+老虫舔猫鼻头——送死	lau zon thie mau beq deu son sy	1700
+烂泥菩萨突勒汤罐里——酥脱	le gni bu saeq deq leq thaon kuoe li sou theq	1700
+烂泥老卜——吃一段汰一段	le gni lau poq chiq iq doe the iq doe	1600
+撺个虱勒头浪搔搔——自寻麻烦	tshoe keq seq leq deu laon sau sau zy zin mo ve	1700
+郎中开棺材店——死活有进帐	laon tson khe kuoe ze tie sy weq yeu tsin tsan	1700
+癞痢头撑伞——无发无天	la li deu tshan se vu faeq vu thie	1700
+香山匠人敲榔头——情得勒情	shian se zian gnin khau laon deu zin teq leq zin	1700
+陆墓火着——窑烟	loq mou hou zaq yau ie	1600
+陆墓太乡绅——瓦老爷	loq mou tha shian sen ngo lau ya	1700
+六月里做亲——勿要棉被	loq ngeq li tsou tshin veq iau mie bi	1700
+六月里吃薄荷——凉勒心里	loq ngeq li chiq bu hou lian leq sin li	1700
+六月里烘膏药——伏贴	loq ngeq li hon kau yaq bu thiq	1700
+绉纱帽子——绸头	tseu so mau tsy zeu deu	1600
+专诸巷买眼镜——配光	tsoe tsyu ghaon ma nge cin phe kuan	1700
+俏眉眼做拨瞎子看——白费心思	tshiau mi nge tsou peq haeq tsy khoe baq fi sin sy	1700
+臭豆腐浪浇麻油——外香骨子臭	tsheu deu vu laon ciau mo yeu nga shian kueq tsy tsheu	1700
+穿条钓白鱼——以小换大	tshoe diau tiau baq ng i siau woe dou	1700
+苍蝇掐脱个头——舞就舞就	tshaon in khaeq theq keq deu vu zeu vu zeu	1700
+七两打勒半斤浪——多仔一点	tshiq lian tan leq poe cin laon tou tsy iq tie	1700
+屎坑里结冰——粪冻	sy khan li ciq pin fen ton	1700
+屎坑浪搭凉棚——臭架子	sy khan laon taeq lian ban tsheu ka tsy	1700
+四金刚腾云——悬空八只脚	sy cin kaon den yun yoe khon poq tseq ciaq	1700
+四金刚葛琵琶——勿能弹	sy cin kaon keq bi bo veq nen de	1700
+西津桥葛糇子——双档	si sin jiau keq gheu tsy saon taon	1700
+西太湖背洗刷马桶——野豁豁	si tha ghou pe si saeq mo thon ya huaeq huaeq	1700
+绣花针突掉勒砻糠里——难寻	sieu ho tsen deq diau leq lon khaon li ne zin	1700
+三骨钿白糖——蘸就光	se kueq die baq daon tse zeu kuan	1700
+松鹤楼葛光面——外吃	son ghoq leu keq kuaon mie nga chiq	1700
+善人桥善人勿善——名不符实	zoe gnin jiau zoe gnin feq zoe min peq vu zeq	1700
+长洲勿让吴县——各勿相让	zan tseu feq gnian ng yoe koq veq sian zan	1700
+长洲勿让吴县——各勿相让	zan tseu feq gnian ghou yoe koq veq sian zan	1700
+上方山葛阴债——还勿清	zaon faon se keq in tsa ghe veq tshin	1700
+城隍庙里葛十三档算盘——算勿清	zen waon miau li keq zeq se taon soe boe soe veq tshin	1700
+肉骨头敲铜鼓——荤咚咚	gnioq kueq deu khau don kou huen ton ton	1700
+告化子吃死蟹——只只好	kau ho tsy chiq sy ha tseq tseq hau	1700
+观音山葛轿子——人抬人	kue in se keq jiau tsy zen de zen	1700
+橄榄核垫台脚——活里活络	koe le gheq die de ciaq weq li weq loq	1700
+隔年葛蚊子——老口	kaq gnie keq men tsy lau kheu	1700
+开洋虾米——曲死	khe yan ho mi chioq sy	1600
+空棺材出丧——木中无人	khon kuoe ze tsheq saon moq tson vu zen	1700
+歪嘴吹喇叭——一团斜气	hua tsy tshyu laeq pa iq doe zia chi	1700
+瞎子磨刀——快哉	haeq tsy mou tau kha tse	1600
+黄鼠狼跺勒鸡罩浪——勿偷也是偷	waon tshyu laon tou leq ci tsau laon veq theu gha zy theu	1700
+红老卜划勒蜡烛帐浪——缠错	ghon lau poq waeq leq laeq tsoq tsan laon zoe tshou	1700
+阿元戴帽子——完	aeq ghioe ta mau tsy woe	1700
+一粒米笃粥——米气也呒不	iq liq mi toq tsoq mi chi gha m peq	1700
+一千铜钿放勒门槛浪——里外半吊子	iq tshie don die faon leq men khe laon li nga poe tiau tsy	1700
+一拳打勒棉花浪——连回音也呒不	iq jioe tan leq mie ho laon lie we in gha m peq	1700
+吴趋坊看会——老等	ng tshyu faon khoe we lau ten	1700
+横泾烧酒——有花头	wan cin sau tsieu yeu hua deu	1600
+
+# ======== 五、谚语 ========
+
+# --- （无小节） ---
+先进山门为大	sie tsin se men we dou	1000
+皇帝勿差饿兵	waon ti veq tshy ngou pin	1000
+说嘴郎中呒好药	se tsyu laon tson m hau yaq	1000
+心慌吃勿得热粥	sin huaon chiq veq teq zeq tsoq	1000
+外甥勿出舅家门	nga san veq tsheq jieu ka men	1000
+拾着仔象牙筷，配穷人家	zeq tsaq tsy zian nga khue phe jion zen ka	1000
+瓦片亦有翻身日	ngo phie yiq yeu fe sen zeq	1000
+棉纱线扳倒石牌楼	mie so sie pe tau te ba leu	1000
+烧香要烧勒枯庙里	sau shian iau sau leq khou miau li	1000
+一镬烧勿出两样饭	iq ghoq sau veq tsheq lian ian ve	1000
+破瓮盐勿出好咸菜	phu on ye veq tsheq hau ye tshe	1000
+烂木头汆勒一浜兜	le moq deu tshoe leq iq pan teu	1000
+荒年饿勿煞手艺人	huaon gnie ngou veq saeq seu gni zen	1000
+开仔饭店勿怕大肚皮	khe tsy ve tie veq pho dou tou bi	1000
+起早起碰着隔夜人	chi tsau chi phan tsaq kaeq ya zen	1000
+痢痢头儿子自家葛好	li li deu gni tsy zy ka keq hau	1000
+阳山高、高、高，不及穹窿半脊腰	yan se kau kau kau peq jiq tshon lon poe tsiq iau	1000
+有理无理，出勒众人嘴里	yeu li vu li tsheq leq tson zen tsyu li	1000
+年轻苦，风吹过；老来苦，真正苦	gnie chin khou fon tshyu kou lau le khou tsen tsen khou	1000
+金乡邻，银亲眷	cin shian lin gni tshin cioe	1000
+船到桥，直苗苗	zoe tau jiau zeq miau miau	1000
+勿吃苦，勿上谱	veq chiq khou veq zan pu	1000
+老大多，打翻船	lau dou tou tan fe zoe	1000
+长末截，短末接	tsan meq ziq toe meq tsiq	1000
+上歪一寸，下歪一尺	zan hua iq tshen shia hua iq tshaq	1000
+少爷落难，大饼当饭	sau ya loq ne dou pin taon ve	1000
+吃一转亏，学一转乖	chiq iq tsoe chiu ghoq iq tsoe kua	1000
+虱多勿痒，债多勿愁	seq tou veq yan tsa tou veq zeu	1000
+顺风背纤，逆风扯篷	zen fon pe tshie gniq fon tsha bon	1000
+行仔春风有夏雨	ghan tsy tshen fon yeu shia yu	1000
+人老筋出，树老根出	zen lau cin tsheq zyu lau ken tsheq	1000
+小洞不补，大洞吃苦	siau don peq pu dou don chiq khou	1000
+小脚一双，眼泪一缸	siau ciaq iq saon nge li iq kaon	1000
+满饭好吃，满话难说	moe ve hau chiq moe gho ne se	1000
+生姜老葛辣，甘蔗老头甜	san cian lau keq laeq koe tso lau deu die	1000
+一只碗勿响，两只碗叮当	iq tseq uoe veq shian lian tseq uoe tin taon	1000
+傩戏锣鼓多，臭人闲话多	nou shi lou kou tou tsheu zen ghe gho tou	1000
+吃茶三万昌，拆尿牛角浜	chiq zo sa me tshan tshaq syu gnieu koq pan	1000
+到仔香花桥，懊捞来勿及	tau tsy shian hua jiau au lau le veq jiq	1000
+瓶口扎得没，人口扎勿没	bin kheu tsaeq teq meq zen kheu tsaeq veq meq	1000
+天浪老鹰大，地浪娘舅大	thie laon lau in dou di laon gnian jieu dou	1000
+少时勿勤俭，老来睏阶沿	sau zyu veq jin jie lau le khuen ka ye	1000
+牙痛勿是病，痛杀无人问	nga thon veq zy bin thon saeq vu zen men	1000
+只要人手多，牌楼搬过河	tseq iau zen seu tou ba leu poe kou ghou	1000
+揩台揩四角，扫地扫壁角	kha the kha sy koq sau di sau piq koq	1000
+吃尽滋味盐好，走尽天边娘好	chiq tsin tsy mi ye hau tseu tsin thie pie gnian hau	1000
+冷粥冷饭好吃，冷言冷语难听	lan tsoq lan ve hau chiq lan ye lan gniu ne thin	1000
+要保小囡平安，常带三分饥寒	iau pau siau noe bin oe zan ta sa fen ci ghoe	1000
+拿人家葛手短，吃人家葛嘴软	no zen ka keq seu toe chiq zen ka keq tsyu ngoe	1000
+新箍马桶三日香，第四日天臭绷绷	sin kou ma don sa zeq shian di sy zeq thie tsheu pan pan	1000
+棒头浪出孝子，筷头浪出逆子	baon deu laon tsheq hau tsy khue deu laon tsheq gniq tsy	1000
+一个和尚一个磬，一个将军一个令	iq kou ghou zan iq kou chin iq kou tsian ciun iq kou lin	1000
+小石头打破水缸，毛毛雨落湿衣裳	siau te deu tan phu syu kaon mau mau yu loq seq i zaon	1000
+长得俏来再才是俏，装得俏来惹人笑	tsan teq tshiau le tse ze zy tshiau tsaon teq tshiau le za zen siau	1000
+饿杀仓街，晒杀北街，着杀旧学前，吃杀观前街	ngou saeq tshaon ka so saeq poq ka tsaq saeq jieu ghoq zie chiq saeq kuoe zie ka	1000
+乌头风，白头雨	ou deu fon baq deu yu	1000
+三朝迷露刮西风	sa tsau mi lou kuaeq si fon	1000
+小暑热吼吼，大暑凉飕飕	siau syu zeq heu heu dou syu lian seu seu	1000
+春打六九头，种田勿用愁	tshen tan loq cieu deu tson die veq yon zeu	1000
+春打六九脚，种田吃一吓	tshen tan loq cieu ciaq tson die chiq iq haq	1000
+春分有雨家家忙	tshen fen yeu yu ka ka maon	1000
+寒食寒，只说蚕；寒食热，只说叶	ghoe zy ghoe tseq se zoe ghoe zy zeq tseq se yiq	1000
+清明晒得沟底白，青草会变麦	tshin men so teq keu ti baq tshi tshau kue pie maq	1000
+做天难做四月天，蚕要温和麦要寒，种菜哥哥要落雨，采桑娘子要晴天	tsou thie ne tsou sy ngeq thie zoe iau uen ghou maq iau ghoe tson tshe kou kou iau loq yu tshe saon gnian tsy iau zin thie	1000
+立夏好日头，秧勒塘里浮	liq shia hau zeq deu ian leq daon li vu	1000
+立夏三朝开蚕档	liq shia sa tsau khe zoe taon	1000
+大麦勿吃小满雨，小麦勿吃芒种水	dou maq veq chiq siau moe yu siau maq veq chiq maon tson syu	1000
+四月南风金不换	sy ngeq na fon cin peq woe	1000
+雷打黄梅头，斫割麦象贼偷	le tan huaon me deu tsoq keq maq zian zeq theu	1000
+雷打黄梅脚，四十五日赤刮刮	le tan huaon me ciaq sy so ou zeq tshaq kuaeq kuaeq	1000
+六月里盖被，十月呒米淘	loq ngeq li ke bi so ngeq m mi dau	1000
+白露葛雨到一荡坏一荡	baq lou keq yu tau iq thaon wa iq thaon	1000
+十月初夜雨，种田人葛饭米	so ngeq tshou ya yu tson die zen keq ve mi	1000
+冬至蚕豆见叶，立夏蚕豆见荚	ton tsyu zoe deu cie yiq liq shia zoe deu cie ciq	1000
+腊雪勿烊，种田人葛饭粮；春雪勿烊，饿断肚肠	laeq siq veq yan tson die zen keq ve lian tshen siq veq yan ngou toe tou zan	1000
+
+双档	saon taon	1100
+老口	lau kheu	1100
+挨也挨勿着	a ghaeq a feq zaq	1100
+节节活	tsiq tsiq weq	1100
+呒工夫	m kon fu	1100
+嗅鲞	shieu sian	1100
+一片白	iq phie baq	1100
+勿知东西南北	feq tsy ton si noe poq	1100
+滚出滚进勿定	kuen tsheq kuen tsin feq din	1100
+死人肚里得知	sy gnin dou li teq tsy	1100
+一套头	iq thau deu	1100
+一眼开眼闭	iq nge khe nge pi	1100
+准足	tsen tsoq	1100
+明吃亏	min chiq khue	1100
+死出风头	sy tsheq fon deu	1100
+难收场	ne seu zan	1100
+勿作柱	feq tsoq zyu	1100
+独出张嘴	doq tsheq tsan tsy	1100
+独一根	doq iq ken	1100
+呒不日脚	m peq gniq ciaq	1100
+勿分上下	feq fen zaon gho	1100
+压勿起	aq feq chi	1100
+一戳就穿	iq tshoq zeu tshoe	1100
+出手勿高	tsheq seu feq kau	1100
+叫到哪里就哪里	ciau tau no li zeu no li	1100
+头挑	deu thiau	1100
+勿相上下	feq sian zaon gho	1100
+卖老	ma lau	1100
+送死	son sy	1100
+酥脱	sou theq	1100
+吃一段汰一段	chiq iq doe da iq doe	1100
+自寻麻烦	zy zin mo ve	1100
+死活有进帐	sy weq yeu tsin tsan	1100
+无发无天	vou faeq vou thie	1100
+情得勒情	zin teq leq zin	1100
+窑烟	yau ie	1100
+瓦老爷	ngo lau ya	1100
+勿要棉被	feq iau mie bi	1100
+凉勒心里	lian leq sin li	1100
+伏贴	voq thiq	1100
+绸头	zeu deu	1100
+配光	phe kuaon	1100
+白费心思	baq fi sin sy	1100
+外香骨子臭	nga shian kueq tsy tsheu	1100
+以小换大	i siau woe dou	1100
+舞就舞就	vu zeu vu zeu	1100
+多仔一点	tou tsy iq tie	1100
+粪冻	fen ton	1100
+臭架子	tsheu ka tsy	1100
+悬空八只脚	yoe khon poq tseq ciaq	1100
+勿能弹	feq nen de	1100
+野豁豁	ya huaeq huaeq	1100
+难寻	ne zin	1100
+蘸就光	tse zeu kuaon	1100
+外吃	nga chiq	1100
+名不符实	min peq vu zeq	1100
+各勿相让	koq feq sian gnian	1100
+还勿清	we feq tshin	1100
+算勿清	soe feq tshin	1100
+荤咚咚	huen ton ton	1100
+只只好	tseq tseq hau	1100
+人抬人	gnin de gnin	1100
+木中无人	moq tson vou gnin	1100
+一团斜气	iq doe zia chi	1100
+快哉	khua tse	1100
+勿偷也是偷	feq theu ghaeq zy theu	1100
+
+# ======== 词表未收（待人工定位） ========
+浴桶	yoq don	1100
+面桶	mie don	1100
+白相	beq sian	1500
+苏州	sou tseu	1500
+苏州市	sou tseu zy	1500
+苏州话	sou tseu wo	1500
+老酒	lau tseu	1500
+蛮好	me hau	1500
+搿搭	geq taeq	1500
+讨厌	thau ie	1500
+巴结	po ciq	1500
+开心	khe sin	1500
+尴尬	ke ka	1500
+闲话	ghe wo	1500
+捞起来一只糠虾	lau chi le iq tseq khaon ho	1100
+蛮蛮大葛水花	me me dou keq syu ho	1100
+佛实梗敬	veq zeq kan cin	1100
+贼实梗防	zeq zeq kan baon	1100
+忘记干干净净	maon ci koe koe zin zin	1100
+答应得噢噢应	taeq in teq au au in	1100
+聚聚转	zi zi tsoe	1100
+笃笃转	toq toq tsoe	1100
+太湖里勿死	tha ghou li feq sy	1100
+卷得拢	cioe teq lon	1100
+摊得开	the teq khe	1100
+呒不脑子	m peq nau tsy	1100
+探脱帽子	thoe theq mau tsy	1100
+头颈绝细	deu cin ziq si	1100
+独想触祭	doq sian tshoq tsi	1100
+踏一脚	daeq iq ciaq	1100
+老鬼不脱手	lau ci peq theq seu	1100
+脱手不老鬼	theq seu peq lau ci	1100
+六月债	loq ngeq tsa	1100
+还得快	we teq khua	1100
+三勿精	se feq tsin	1100
+猪头肉	tsy deu gnioq	1100
+嘴里滴搭	tsy li tiq taeq	1100
+腰里悉煞	iau li siq saeq	1100
+初一橹	tshou iq lou	1100
+月半一橹	ngeq poe iq lou	1100
+千拣万拣	tshie cie ve cie	1100
+拣着个猪头瞎眼	cie zaq keq tsy deu haeq nge	1100
+亲兄弟	tshin shion di	1100
+明算帐	min soe tsan	1100
+七颠八倒	tshiq tie poq tau	1100
+廿五送灶	gnie ng son tsau	1100
+三刀蜀勿热	se tau zoq feq gniq	1100
+四刀勿出血	sy tau feq tsheq shiuq	1100
+三对头	se te deu	1100
+六对面	loq te mie	1100
+三百日浪荡	se paq gniq laon daon	1100
+六十日赶忙	loq zeq gniq koe maon	1100
+屋里呒不夜米饭	ueq li m peq ya mi ve	1100
+身浪软披披	sen laon ngoe phi phi	1100
+只当拜年帖子	tseq taon pa gnie thiq tsy	1100
+城砖甩上来	zen tsoe huaeq zaon le	1100
+大一码	dou iq mo	1100
+长一码	zan iq mo	1100
+十得咕	zeq teq kou	1100
+廿四咕	gnie sy kou	1100
+一句呒着落	iq ciu m zaq loq	1100
+十句九笃落	zeq ciu cieu toq loq	1100
+桥归桥	jiau kue jiau	1100
+路归路	lou kue lou	1100
+儿子勿养	gni tsy feq yan	1100
+耽搁老娘	te koq lau gnian	1100
+人搀仔勿走	gnin tshe tsy feq tseu	1100
+鬼搀仔直奔	ci tshe tsy zeq pen	1100
+夜摸索	ya moq soq	1100
+日勿做	gniq feq tsou	1100
+夜图一忽	ya dou iq hueq	1100
+日图三顿	gniq dou se ten	1100
+摇仔半日橹	yau tsy poe gniq lou	1100
+缆也勽解	le ghaeq au ka	1100
+亦做师娘	yiq tsou sy gnian	1100
+亦做鬼	yiq tsou ci	1100
+一淘死	iq dau sy	1100
+搁落取	koq loq tshi	1100
+望到平望八坼	maon tau bin baon poq tshaq	1100
+眼睛一只	nge tsin iq tseq	1100
+两头掉勿落	lian deu diau feq loq	1100
+眼泪簌落落	nge le soq loq loq	1100
+落个样	loq keq yan	1100
+鞋子勿着	gha tsy feq zaq	1100
+乌勿三	ou feq se	1100
+白勿四	baq feq sy	1100
+自掇凳	zy teq ten	1100
+扯勿着	tsho feq zaq	1100
+搭勿够	taeq feq keu	1100
+一扫光	iq sau kuaon	1100
+吃茶	chiq zo	1500
+小囡	siau noe	1500
+做生活	tsou san weq	1500
+阿曾	aeq zen	1500
+觉着	koq zaq	1500
+晓得	shiau teq	1500
+挨上门	a zaon men	1500
+落苏	loq sou	1500
+合算	keq soe	1500
+白相干	beq sian koe	1500
+苏州闲话	sou tseu ghe wo	1500
+哪搭	no taeq	1500
+勿要紧	feq iau cin	1500
+对勿起	te feq chi	1500
+谢谢倷	zia zia ne	1500
+搞七廿三	kau tshiq gnie se	1500
+厾脱	toq theq	1500
+勿曾	feq zen	1500
+老古董	lau kou ton	1500
+吃烟	chiq ie	1500
+吃酒	chiq tseu	1500
+吃生活	chiq san weq	1500
+吃官司	chiq kuoe sy	1500
+勿晓得	feq shiau teq	1500
+勿来事	feq le zy	1500
+勿作兴	feq tsoq shin	1500
+勿大好	feq da hau	1500
+蛮赞	me tse	1500
+灵光	lin kuaon	1500
+作孽	tsoq gniq	1500
+难过	ne kou	1500
+清清爽爽	tshin tshin saon saon	1500
+舒舒齐齐	syu syu zi zi	1500
+整整齐齐	tsen tsen zi zi	1500
+污一脚	ou iq ciaq	1100
+死勒央沟里	sy leq ian keu li	1100
